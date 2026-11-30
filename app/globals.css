@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+body {
+  @apply min-h-screen text-slate-100 antialiased;
+  background:
+    radial-gradient(60rem 40rem at 8% -10%, rgba(139, 92, 246, 0.35), transparent 60%),
+    radial-gradient(50rem 35rem at 100% 0%, rgba(59, 130, 246, 0.30), transparent 60%),
+    radial-gradient(50rem 40rem at 50% 115%, rgba(16, 185, 129, 0.25), transparent 60%),
+    #070816;
+  background-attachment: fixed;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  border-radius: 1.25rem;
+}
+.glow { box-shadow: 0 0 36px rgba(139, 92, 246, 0.45); }
+.aurora-text {
+  background: linear-gradient(90deg, #a78bfa, #60a5fa, #34d399);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.btn-aurora { background: linear-gradient(90deg, #7c3aed, #2563eb, #059669); }
+:focus-visible { outline: 2px solid #a78bfa; outline-offset: 2px; }
